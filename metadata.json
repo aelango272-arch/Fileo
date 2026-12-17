@@ -1,0 +1,6 @@
+{
+  "name": "Folio Notes",
+  "description": "A clean, responsive notes management workspace with instant search, categorization, pinning, archiving, and automatic Local Storage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
